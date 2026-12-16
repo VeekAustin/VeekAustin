@@ -3,7 +3,7 @@
 **Fullstack developer (MERN / Next.js / TypeScript)** based in Port Harcourt, Nigeria.
 I build full-stack web apps from database to UI, and I'm currently open to **frontend, backend and fullstack roles**.
 
-🌐 [Portfolio](https://my-portfolio-vert-nine-74.vercel.app/)  · ✉️ austinveek@gmail.com
+🌐 [Portfolio](https://my-portfolio-vert-nine-74.vercel.app/)  · ✉️ iniekevictor@gmail.com
 
 ---
 
